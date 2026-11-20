@@ -1,0 +1,32 @@
+{
+  "name": "Ghana DRE Blue Gold",
+  "dataColors": ["#00509D", "#FDC500", "#003F88", "#FFD500", "#00296B", "#5C8FC7", "#B38F00", "#9DB9DD"],
+  "background": "#FFFFFF",
+  "foreground": "#00296B",
+  "tableAccent": "#00509D",
+  "good": "#00509D",
+  "neutral": "#FDC500",
+  "bad": "#B38F00",
+  "maximum": "#00296B",
+  "center": "#00509D",
+  "minimum": "#9DB9DD",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#00296B" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 11, "color": "#00296B" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#00296B" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#00296B" } } }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#D6E0EE" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F3F6FB" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
